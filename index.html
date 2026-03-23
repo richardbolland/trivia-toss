@@ -4,8 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Trivia Toss</title>
-  <script type="module" crossorigin src="/trivia-toss/assets/index-DbYz-yQi.js"></script>
-  <link rel="stylesheet" crossorigin href="/trivia-toss/assets/index-DxiE9glN.css">
+  <script type="module" crossorigin src="/trivia-toss/assets/index-kpMhXQFz.js"></script>
+  <link rel="stylesheet" crossorigin href="/trivia-toss/assets/index-CZRIhCGV.css">
 </head>
 <body>
     <div id="login-modal">
@@ -14,19 +14,45 @@
             
             <input type="text" id="username" placeholder="Enter Username" required>
             
-            <select id="house-select" required>
-                <option value="" disabled selected>Select House</option>
-                <option value="Nexus">Nexus</option>
-                <option value="Synergy">Synergy</option>
-                <option value="Lumina">Lumina</option>
-                <option value="Zenith">Zenith</option>
-            </select>
+            <select id="house-select">
+    <option value="" disabled selected>Select your house...</option>
+    <option value="Nexus">Nexus</option>
+    <option value="Synergy">Synergy</option>
+    <option value="Lumina">Lumina</option>
+    <option value="Zenith">Zenith</option>
+</select>
 
             <button id="btn-login">Join Game</button>
         </div>
     </div>
 
     <canvas id="rive-canvas"></canvas>
+
+    <button id="btn-settings" class="settings-btn hidden">⚙️</button>
+
+<div id="settings-modal" class="modal hidden">
+    <div class="modal-content">
+        <h2>Settings</h2>
+        
+        <div class="input-group">
+            <label for="new-username">Change Username:</label>
+            <input type="text" id="new-username" placeholder="New Username" maxlength="15">
+            <button id="btn-update-username">Save Name</button>
+        </div>
+
+        <hr style="margin: 20px 0; border: 1px solid #ccc;">
+
+        <button id="btn-logout" style="background-color: #ff4757;">Logout / Switch User</button>
+        <button id="btn-close-settings" style="background-color: #747d8c; margin-top: 10px;">Close</button>
+    </div>
+</div>
+
+<div id="loading-screen" class="modal hidden">
+    <div class="loading-content">
+        <img src="/trivia-toss/Logo.svg" alt="Otty Logo" class="pulsing-logo">
+        <h2 id="loading-text">Otty is getting ready...</h2>
+    </div>
+</div>
 
 </body>
 </html>
