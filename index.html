@@ -4,18 +4,25 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Trivia Toss</title>
-  <script type="module" crossorigin src="/trivia-toss/assets/index-D3n_8XF3.js"></script>
-  <link rel="stylesheet" crossorigin href="/trivia-toss/assets/index-Ci1FwmW5.css">
+  <script type="module" crossorigin src="/trivia-toss/assets/index-DbYz-yQi.js"></script>
+  <link rel="stylesheet" crossorigin href="/trivia-toss/assets/index-DxiE9glN.css">
 </head>
 <body>
     <div id="login-modal">
         <div class="login-box">
-            <h2>Welcome to Trivia Toss</h2>
-            <input type="email" id="email" placeholder="Email">
-            <input type="password" id="password" placeholder="Password">
-            <button id="btn-login-email">Login / Register</button>
-            <hr style="border-color: #555; margin: 20px 0;">
-            <button id="btn-login-google" class="google-btn">Sign in with Google</button>
+            <img src="/trivia-toss/Logo.svg" alt="Trivia Toss Logo" id="game-logo" />
+            
+            <input type="text" id="username" placeholder="Enter Username" required>
+            
+            <select id="house-select" required>
+                <option value="" disabled selected>Select House</option>
+                <option value="Nexus">Nexus</option>
+                <option value="Synergy">Synergy</option>
+                <option value="Lumina">Lumina</option>
+                <option value="Zenith">Zenith</option>
+            </select>
+
+            <button id="btn-login">Join Game</button>
         </div>
     </div>
 
