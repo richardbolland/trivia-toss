@@ -4,27 +4,28 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Trivia Toss</title>
-  <script type="module" crossorigin src="/trivia-toss/assets/index-kpMhXQFz.js"></script>
+  <script type="module" crossorigin src="/trivia-toss/assets/index-DeKpHejR.js"></script>
   <link rel="stylesheet" crossorigin href="/trivia-toss/assets/index-CZRIhCGV.css">
 </head>
 <body>
     <div id="login-modal">
-        <div class="login-box">
-            <img src="/trivia-toss/Logo.svg" alt="Trivia Toss Logo" id="game-logo" />
-            
-            <input type="text" id="username" placeholder="Enter Username" required>
-            
-            <select id="house-select">
-    <option value="" disabled selected>Select your house...</option>
-    <option value="Nexus">Nexus</option>
-    <option value="Synergy">Synergy</option>
-    <option value="Lumina">Lumina</option>
-    <option value="Zenith">Zenith</option>
-</select>
-
-            <button id="btn-login">Join Game</button>
-        </div>
+    
+    <div class="login-box">
+        <img src="/trivia-toss/Logo.svg" alt="Otty Logo" id="game-logo">
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="text" id="grade" placeholder="Grade (e.g., 5th Grade)" required>
+        <input type="email" id="email" placeholder="Email Address" required>
+        <select id="house-select" required>
+            <option value="" disabled selected>Select Your House</option>
+            <option value="Lumina">Lumina</option>
+            <option value="Nexus">Nexus</option>
+            <option value="Synergy">Synergy</option>
+            <option value="Zenith">Zenith</option>
+        </select>
+        <button id="btn-login">Join Game</button>
     </div>
+    
+</div>
 
     <canvas id="rive-canvas"></canvas>
 
@@ -35,15 +36,19 @@
         <h2>Settings</h2>
         
         <div class="input-group">
-            <label for="new-username">Change Username:</label>
-            <input type="text" id="new-username" placeholder="New Username" maxlength="15">
-            <button id="btn-update-username">Save Name</button>
+            <label for="new-name">Change Name:</label>
+            <input type="text" id="new-name">
         </div>
-
+        <button id="btn-update-name" style="background-color: #2ed573; margin-bottom: 20px; width: 100%;">Save Name</button>
+        <button id="btn-logout" style="background-color: #ff4757; width: 100%;">Logout / Switch User</button>
         <hr style="margin: 20px 0; border: 1px solid #ccc;">
-
-        <button id="btn-logout" style="background-color: #ff4757;">Logout / Switch User</button>
-        <button id="btn-close-settings" style="background-color: #747d8c; margin-top: 10px;">Close</button>
+        <div class="input-group" style="margin-bottom: 10px;">
+            <label for="admin-password" style="color: #f39c12;">Admin: Force New Questions</label>
+            <input type="password" id="admin-password" placeholder="Enter Admin Password">
+        </div>
+        <button id="btn-reset-seed" style="background-color: #f39c12; width: 100%; margin-bottom: 20px;">Shuffle Questions</button>
+        <hr style="margin: 20px 0; border: 1px solid #ccc;">
+        <button id="btn-close-settings" style="background-color: #747d8c; margin-top: 10px; width: 100%;">Close</button>
     </div>
 </div>
 
