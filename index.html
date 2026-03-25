@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Trivia Toss</title>
-  <script type="module" crossorigin src="/trivia-toss/assets/index-DeKpHejR.js"></script>
+  <script type="module" crossorigin src="/trivia-toss/assets/index-D-cpbMap.js"></script>
   <link rel="stylesheet" crossorigin href="/trivia-toss/assets/index-CZRIhCGV.css">
 </head>
 <body>
@@ -40,14 +40,29 @@
             <input type="text" id="new-name">
         </div>
         <button id="btn-update-name" style="background-color: #2ed573; margin-bottom: 20px; width: 100%;">Save Name</button>
-        <button id="btn-logout" style="background-color: #ff4757; width: 100%;">Logout / Switch User</button>
+
         <hr style="margin: 20px 0; border: 1px solid #ccc;">
+
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+            <label for="toggle-music" style="font-weight: bold; color: #57606f;">Mute Background Music</label>
+            <input type="checkbox" id="toggle-music" style="width: 20px; height: 20px; cursor: pointer;">
+        </div>
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <label for="toggle-sfx" style="font-weight: bold; color: #57606f;">Mute Game SFX</label>
+            <input type="checkbox" id="toggle-sfx" style="width: 20px; height: 20px; cursor: pointer;">
+        </div>
+
+        <hr style="margin: 20px 0; border: 1px solid #ccc;">
+
         <div class="input-group" style="margin-bottom: 10px;">
             <label for="admin-password" style="color: #f39c12;">Admin: Force New Questions</label>
             <input type="password" id="admin-password" placeholder="Enter Admin Password">
         </div>
         <button id="btn-reset-seed" style="background-color: #f39c12; width: 100%; margin-bottom: 20px;">Shuffle Questions</button>
+        
         <hr style="margin: 20px 0; border: 1px solid #ccc;">
+
+        <button id="btn-logout" style="background-color: #ff4757; width: 100%;">Logout / Switch User</button>
         <button id="btn-close-settings" style="background-color: #747d8c; margin-top: 10px; width: 100%;">Close</button>
     </div>
 </div>
